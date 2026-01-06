@@ -1,0 +1,46 @@
+/* Smooth gradient animation */
+@keyframes gradient-x {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 8s ease infinite;
+}
+
+/* Floating circles */
+.circle {
+  position: absolute;
+  bottom: -150px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: float 15s linear infinite;
+  left: 10%;
+}
+
+.circle:nth-child(2) {
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  animation-duration: 20s;
+}
+
+.circle:nth-child(3) {
+  left: 80%;
+  width: 150px;
+  height: 150px;
+  animation-duration: 18s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 0.6; }
+  50% { transform: translateY(-800px) scale(1.2); opacity: 0.3; }
+  100% { transform: translateY(-1600px) scale(1); opacity: 0; }
+}
+
+.delay-2000 { animation-delay: 2s; }
+.delay-4000 { animation-delay: 4s; }

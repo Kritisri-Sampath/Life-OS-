@@ -1,0 +1,76 @@
+/* 🌟 Base Styles */
+/* Default Tailwind Reset + Font */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000; /* Default dark background */
+  color: #fff;
+}
+
+/* Code Font */
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 🌌 Neon Cyberpunk Background */
+.neon-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  z-index: 0;
+}
+
+/* 🔲 Neon Grid Overlay */
+.neon-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(90deg, transparent 24%, rgba(255,255,255,0.08) 25%, rgba(255,255,255,0.08) 26%, transparent 27%, transparent 74%, rgba(255,255,255,0.08) 75%, rgba(255,255,255,0.08) 76%, transparent 77%),
+    linear-gradient(0deg, transparent 24%, rgba(255,255,255,0.08) 25%, rgba(255,255,255,0.08) 26%, transparent 27%, transparent 74%, rgba(255,255,255,0.08) 75%, rgba(255,255,255,0.08) 76%, transparent 77%);
+  background-size: 40px 40px;
+  opacity: 0.2;
+  z-index: 1;
+}
+
+/* ✨ Neon Glow Effect */
+.neon-glow {
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.8), 0 0 40px rgba(0, 255, 255, 0.6);
+}
+
+/* 🎛 Neon Input + Button */
+.neon-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid #ff00ff;
+  padding: 12px;
+  border-radius: 12px;
+  color: #fff;
+  outline: none;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+  transition: 0.3s;
+}
+.neon-input:focus {
+  box-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff;
+}
+
+/* Neon Button */
+.neon-btn {
+  background: #ff00ff;
+  border: none;
+  padding: 12px 24px;
+  margin-left: 10px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff;
+}
+.neon-btn:hover {
+  background: #00ffff;
+  box-shadow: 0 0 25px #00ffff, 0 0 50px #ff00ff;
+}
